@@ -9,14 +9,14 @@ topic: Mapping
 content_type: Text
 tags: [game, map, mapping, project]
 rating: 3
-views: 3907
+views: 3918
 upvotes: 4
 downvotes: 0
 updated: 'Updated
 
   6 months ago'
 summary: This guide explains how to create a map project that targets a specific game.
-scraped_at: '2026-11-29T15:14:57Z'
+scraped_at: '2026-11-30T18:38:09Z'
 ---
 
 # Creating a Map Project
