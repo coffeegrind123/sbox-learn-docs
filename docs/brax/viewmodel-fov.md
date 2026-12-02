@@ -7,13 +7,13 @@ author_slug: brax
 topic: Capable
 content_type: Text
 rating: 2
-views: 146
+views: 150
 upvotes: 1
 downvotes: 0
 updated: 'Updated
 
-  29 days ago'
-scraped_at: '2026-11-30T18:38:09Z'
+  one month ago'
+scraped_at: '2026-12-02T01:30:50Z'
 ---
 
 # Seperate viewmodel FOV rendering

@@ -9,14 +9,14 @@ topic: Coding
 content_type: Text
 tags: [code, data, info, leaderboard]
 rating: 3
-views: 2467
+views: 2470
 upvotes: 4
 downvotes: 0
 updated: 'Updated
 
   5 months ago'
 summary: A brief insight on how to make use of s&box's stats service.
-scraped_at: '2026-11-30T18:38:09Z'
+scraped_at: '2026-12-02T01:30:50Z'
 ---
 
 # How do I use the Stats System?
