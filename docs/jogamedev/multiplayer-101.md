@@ -8,14 +8,14 @@ topic: Capable
 content_type: Text
 tags: [multiplayer, network, synchronize]
 rating: 2
-views: 3098
+views: 3101
 upvotes: 2
 downvotes: 0
 updated: 'Updated
 
   6 months ago'
 summary: A super-simple guide to make a multiplayer game quickly!
-scraped_at: '2026-12-02T01:30:50Z'
+scraped_at: '2026-12-03T06:30:39Z'
 ---
 
 # Multiplayer 101 - Easy as pie!
