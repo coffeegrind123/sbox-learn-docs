@@ -8,14 +8,14 @@ difficulty: Beginner
 topic: Platform
 content_type: Text
 rating: 4
-views: 3530
+views: 3536
 upvotes: 8
 downvotes: 0
 updated: 'Updated
 
   6 months ago'
 summary: If your published game has missing images, check this out
-scraped_at: '2026-12-03T06:30:39Z'
+scraped_at: '2026-12-04T14:28:13Z'
 ---
 
 # Resource Files

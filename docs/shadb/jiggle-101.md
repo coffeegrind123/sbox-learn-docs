@@ -8,14 +8,14 @@ topic: Capable
 content_type: Text
 tags: [bones, cosmetics, jiggle]
 rating: 5
-views: 5525
+views: 5537
 upvotes: 30
 downvotes: 0
 updated: 'Updated
 
   6 months ago'
 summary: A quick how-to for people already familiar with the basics of creating cosmetics.
-scraped_at: '2026-12-03T06:30:39Z'
+scraped_at: '2026-12-04T14:28:13Z'
 ---
 
 # Setting up jigglebones for cosmetics
