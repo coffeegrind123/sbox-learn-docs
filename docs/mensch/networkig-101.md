@@ -7,14 +7,14 @@ author_slug: mensch
 topic: Networking
 tags: [basics, beginner, networking, simple]
 rating: 2
-views: 3711
+views: 3716
 upvotes: 8
 downvotes: 9
 updated: 'Updated
 
   6 months ago'
 summary: Networking basics in just 4 steps.
-scraped_at: '2026-12-04T14:28:13Z'
+scraped_at: '2026-12-05T15:19:20Z'
 ---
 
 # Simple Multiplayer Game

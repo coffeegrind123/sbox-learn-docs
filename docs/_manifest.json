@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-04T14:28:13Z",
+  "scraped_at": "2026-12-05T15:19:20Z",
   "count": 42,
   "tutorials": [
     {
@@ -245,6 +245,21 @@
       "url": "https://sbox.game/learn/tobidev5/ui-images"
     },
     {
+      "path": "notpointless/creating-custom-player-models",
+      "title": "Importing & Rigging Custom Player Models",
+      "difficulty": null,
+      "topic": "Capable",
+      "content_type": "Video",
+      "tags": [
+        "animations",
+        "character",
+        "easy",
+        "importing"
+      ],
+      "author": "chomnr",
+      "url": "https://sbox.game/learn/notpointless/creating-custom-player-models"
+    },
+    {
       "path": "titanovsky/cc-bton",
       "title": "👽 How to make button",
       "difficulty": "Beginner",
@@ -318,21 +333,6 @@
       ],
       "author": "Facepunch",
       "url": "https://sbox.game/learn/facepunch/map-project"
-    },
-    {
-      "path": "notpointless/creating-custom-player-models",
-      "title": "Importing & Rigging Custom Player Models",
-      "difficulty": null,
-      "topic": "Capable",
-      "content_type": "Video",
-      "tags": [
-        "animations",
-        "character",
-        "easy",
-        "importing"
-      ],
-      "author": "chomnr",
-      "url": "https://sbox.game/learn/notpointless/creating-custom-player-models"
     },
     {
       "path": "redkite/2d-topdown-movement-tutorial",
