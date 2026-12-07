@@ -9,14 +9,14 @@ topic: Platform
 content_type: Text
 tags: [guides, links, maps, tutorial]
 rating: 3
-views: 3386
+views: 3387
 upvotes: 5
 downvotes: 0
 updated: 'Updated
 
   6 months ago'
 summary: An Open-Source "Subway Map" for all things S&Box
-scraped_at: '2026-12-07T18:43:34Z'
+scraped_at: '2026-12-07T22:42:44Z'
 ---
 
 # SBox Resources, An Open-Source "Subway Map" for all things S&Box
