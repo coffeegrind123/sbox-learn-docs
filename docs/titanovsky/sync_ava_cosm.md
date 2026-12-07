@@ -9,14 +9,14 @@ topic: Networking
 content_type: Text
 tags: [dress, dresser, rpc, sync]
 rating: 2
-views: 3645
+views: 3649
 upvotes: 6
 downvotes: 4
 updated: 'Updated
 
   6 months ago'
 summary: It's time for everyone to show off your clothing
-scraped_at: '2026-12-06T15:22:25Z'
+scraped_at: '2026-12-07T16:50:54Z'
 ---
 
 # 👗 Sync avatar's cosmetics

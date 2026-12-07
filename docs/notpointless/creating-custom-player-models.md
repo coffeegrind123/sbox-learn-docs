@@ -8,14 +8,14 @@ topic: Capable
 content_type: Video
 tags: [animations, character, easy, importing]
 rating: 3
-views: 389
+views: 404
 upvotes: 3
 downvotes: 0
 updated: 'Updated
 
-  26 days ago'
+  27 days ago'
 summary: import and rig custom player models
-scraped_at: '2026-12-06T15:22:25Z'
+scraped_at: '2026-12-07T16:50:54Z'
 ---
 
 # Importing & Rigging Custom Player Models
