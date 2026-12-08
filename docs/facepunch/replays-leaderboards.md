@@ -8,7 +8,7 @@ topic: Capable
 content_type: Text
 tags: [code, data, ghost, maker]
 rating: 4
-views: 3088
+views: 3090
 upvotes: 7
 downvotes: 0
 updated: 'Updated
@@ -16,7 +16,7 @@ updated: 'Updated
   5 months ago'
 summary: How to leverage storing information in stats to make a ghost replay system
   powered by Movie Maker.
-scraped_at: '2026-12-08T11:03:11Z'
+scraped_at: '2026-12-08T17:49:18Z'
 ---
 
 # Ghost Replays via Movie Maker + Stats Data
