@@ -8,14 +8,14 @@ topic: Capable
 content_type: Text
 tags: [quality, render, settings, shader]
 rating: 4
-views: 4160
+views: 4163
 upvotes: 13
 downvotes: 0
 updated: 'Updated
 
   6 months ago'
 summary: How to make your shaders run better when players have low video settings
-scraped_at: '2026-12-07T22:42:44Z'
+scraped_at: '2026-12-08T09:56:59Z'
 ---
 
 # Writing shaders that respond to Quality Settings
