@@ -8,14 +8,14 @@ topic: Capable
 content_type: Text
 tags: [dedicated, dedicatedserver, guide, linux]
 rating: 2
-views: 1897
+views: 1909
 upvotes: 2
 downvotes: 0
 updated: 'Updated
 
   2 months ago'
 summary: Learn how to setup your own dediacted servers - no subscriptions needed
-scraped_at: '2026-12-08T17:49:18Z'
+scraped_at: '2026-12-09T20:09:09Z'
 ---
 
 # Setting up a Dedicated Server
