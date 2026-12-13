@@ -10,7 +10,7 @@ shell — we need a real browser.
 
 We use Camoufox (fingerprint-resistant Firefox + Playwright bindings) the
 same way the user's other GitHub-Actions scrapers do: a prebuilt binary is
-checked out into `backend/camoufox_build/camoufox-bin` and discovered here.
+checked out into `backend/camoufox_build/camoucat-bin` and discovered here.
 
 Output layout mirrors Facepunch/sbox-docs so the addon-side LearnRepoCache
 can copy DocsRepoCache verbatim (tarball download → strip leading dir +
@@ -69,7 +69,7 @@ REPO_DIR = BACKEND_DIR.parent                         # repo root
 DEFAULT_OUT = REPO_DIR / "docs"
 
 # Camoufox binary discovery — same conventions as the user's other scrapers.
-# In CI the binary is unpacked to backend/camoufox_build/camoufox-bin and
+# In CI the binary is unpacked to backend/camoufox_build/camoucat-bin and
 # registered with the camoufox library by backend/setup_camoufox.py.
 #
 # camoufox >=0.5 replaced the FLAT cache layout (binary directly in
@@ -80,17 +80,17 @@ DEFAULT_OUT = REPO_DIR / "docs"
 # pre-0.5 installs.
 def _discover_camoufox_bin() -> Path | None:
     candidates = [
-        Path("/opt/camoufox/camoufox-bin"),
-        BACKEND_DIR / "camoufox_build" / "camoufox-bin",
+        Path("/opt/camoufox/camoucat-bin"),
+        BACKEND_DIR / "camoufox_build" / "camoucat-bin",
     ]
     try:
-        from camoufox.pkgman import camoufox_path
-        candidates.append(Path(camoufox_path(download_if_missing=False)) / "camoufox-bin")
+        from camoucat.pkgman import camoucat_path
+        candidates.append(Path(camoucat_path(download_if_missing=False)) / "camoucat-bin")
     except Exception:
         pass
     try:
         from platformdirs import user_cache_dir
-        candidates.append(Path(user_cache_dir("camoufox")) / "camoufox-bin")
+        candidates.append(Path(user_cache_dir("camoucat")) / "camoucat-bin")
     except Exception:
         pass
     for c in candidates:
@@ -547,7 +547,7 @@ async def scrape_all(output_dir: Path, limit: int | None, single: str | None) ->
     log(f"using camoufox: {camoufox_path}")
 
     try:
-        from camoufox.async_api import AsyncCamoufox
+        from camoucat.async_api import AsyncCamoucat
     except ImportError:
         log("ERROR: camoufox not installed (pip install camoufox)")
         return 0
@@ -574,7 +574,7 @@ async def scrape_all(output_dir: Path, limit: int | None, single: str | None) ->
     written = 0
     index_rows: list[dict] = []
 
-    async with AsyncCamoufox(**kwargs) as browser:
+    async with AsyncCamoucat(**kwargs) as browser:
         page = await browser.new_page()
 
         if single:

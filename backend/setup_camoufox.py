@@ -32,10 +32,10 @@ REPO_NAME = os.environ.get("CAMOUFOX_REPO_NAME", "jwriter20")
 def main() -> int:
     build_dir = Path(sys.argv[1] if len(sys.argv) > 1 else Path(__file__).parent / "camoufox_build").resolve()
 
-    binary = build_dir / "camoufox-bin"
+    binary = build_dir / "camoucat-bin"
     version_json = build_dir / "version.json"
     if not binary.exists():
-        print(f"ERROR: no camoufox-bin at {binary}", file=sys.stderr)
+        print(f"ERROR: no camoucat-bin at {binary}", file=sys.stderr)
         return 1
 
     # Not every release ships version.json - the JWriter20 FF152 build does not -
@@ -68,7 +68,7 @@ def main() -> int:
 
     from platformdirs import user_cache_dir
 
-    cache = Path(user_cache_dir("camoufox"))
+    cache = Path(user_cache_dir("camoucat"))
     target = cache / rel_path
 
     # Rebuild from scratch: a stale flat-layout cache makes camoufox_path() wipe
@@ -88,10 +88,10 @@ def main() -> int:
     os.chmod(binary, 0o755)
 
     # Verify through the library itself, not by re-checking our own assumptions.
-    from camoufox.pkgman import camoufox_path, installed_verstr
+    from camoucat.pkgman import camoucat_path, installed_verstr
 
     verstr = installed_verstr()
-    resolved = camoufox_path(download_if_missing=False)
+    resolved = camoucat_path(download_if_missing=False)
     if Path(resolved).resolve() != build_dir:
         print(f"ERROR: camoufox resolved to {resolved}, expected {build_dir}", file=sys.stderr)
         return 1
