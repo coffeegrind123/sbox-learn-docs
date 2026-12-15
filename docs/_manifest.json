@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-13T21:01:07Z",
-  "count": 43,
+  "scraped_at": "2026-12-15T00:51:45Z",
+  "count": 42,
   "tutorials": [
     {
       "path": "facepunch/creating-a-door",
@@ -320,6 +320,16 @@
       "url": "https://sbox.game/learn/softsplit/porting-maps"
     },
     {
+      "path": "endf13ld/sprite-controller",
+      "title": "Creating a Sprite Controller in s&box",
+      "difficulty": null,
+      "topic": "Capable",
+      "content_type": "Text",
+      "tags": [],
+      "author": "ENDF13LD",
+      "url": "https://sbox.game/learn/endf13ld/sprite-controller"
+    },
+    {
       "path": "facepunch/map-project",
       "title": "Creating a Map Project",
       "difficulty": "Beginner",
@@ -416,31 +426,6 @@
       ],
       "author": "Facepunch",
       "url": "https://sbox.game/learn/facepunch/creating-a-room"
-    },
-    {
-      "path": "endf13ld/sprite-controller",
-      "title": "Creating a Sprite Controller in s&box",
-      "difficulty": null,
-      "topic": "Capable",
-      "content_type": "Text",
-      "tags": [],
-      "author": "ENDF13LD",
-      "url": "https://sbox.game/learn/endf13ld/sprite-controller"
-    },
-    {
-      "path": "beswitched/git-lfs",
-      "title": "Git LFS & .gitattributes setup",
-      "difficulty": null,
-      "topic": "Capable",
-      "content_type": "Text",
-      "tags": [
-        "git",
-        "gitattributes",
-        "github",
-        "lfs"
-      ],
-      "author": "BESWITCHED",
-      "url": "https://sbox.game/learn/beswitched/git-lfs"
     },
     {
       "path": "jogamedev/multiplayer-101",
@@ -618,12 +603,19 @@
   "defender": {
     "active": true,
     "scanned": 44,
-    "passed": 43,
+    "passed": 42,
     "blocked": [
       {
         "source": "nite/lowcfg",
         "riskLevel": "high",
-        "tier2Score": 0.9561267568543602,
+        "tier2Score": 0.9641149675171444,
+        "detections": [],
+        "patternsByField": {}
+      },
+      {
+        "source": "beswitched/git-lfs",
+        "riskLevel": "high",
+        "tier2Score": 0.9545349591557527,
         "detections": [],
         "patternsByField": {}
       }
