@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-16T01:59:55Z",
+  "scraped_at": "2026-12-16T16:49:16Z",
   "count": 42,
   "tutorials": [
     {
@@ -245,21 +245,6 @@
       "url": "https://sbox.game/learn/tobidev5/ui-images"
     },
     {
-      "path": "notpointless/creating-custom-player-models",
-      "title": "Importing & Rigging Custom Player Models",
-      "difficulty": null,
-      "topic": "Capable",
-      "content_type": "Video",
-      "tags": [
-        "animations",
-        "character",
-        "easy",
-        "importing"
-      ],
-      "author": "chomnr",
-      "url": "https://sbox.game/learn/notpointless/creating-custom-player-models"
-    },
-    {
       "path": "titanovsky/cc-bton",
       "title": "👽 How to make button",
       "difficulty": "Beginner",
@@ -428,6 +413,21 @@
       "url": "https://sbox.game/learn/facepunch/creating-a-room"
     },
     {
+      "path": "notpointless/creating-custom-player-models",
+      "title": "Importing & Rigging Custom Player Models",
+      "difficulty": null,
+      "topic": "Capable",
+      "content_type": "Video",
+      "tags": [
+        "animations",
+        "character",
+        "easy",
+        "importing"
+      ],
+      "author": "chomnr",
+      "url": "https://sbox.game/learn/notpointless/creating-custom-player-models"
+    },
+    {
       "path": "jogamedev/multiplayer-101",
       "title": "Multiplayer 101 - Easy as pie!",
       "difficulty": null,
@@ -457,20 +457,6 @@
       "url": "https://sbox.game/learn/titanovsky/sync_ava_cosm"
     },
     {
-      "path": "notpointless/retarget-humanoid-animations",
-      "title": "Retargeting Humanoid Animations",
-      "difficulty": "Beginner",
-      "topic": "Animation",
-      "content_type": "Video",
-      "tags": [
-        "animation",
-        "humanoid",
-        "retargeting"
-      ],
-      "author": "chomnr",
-      "url": "https://sbox.game/learn/notpointless/retarget-humanoid-animations"
-    },
-    {
       "path": "rabbi32/shaders-for-noobs",
       "title": "📜 Writing Shaders For Beginners",
       "difficulty": "Beginner",
@@ -484,6 +470,20 @@
       ],
       "author": "Rabbi32",
       "url": "https://sbox.game/learn/rabbi32/shaders-for-noobs"
+    },
+    {
+      "path": "notpointless/retarget-humanoid-animations",
+      "title": "Retargeting Humanoid Animations",
+      "difficulty": "Beginner",
+      "topic": "Animation",
+      "content_type": "Video",
+      "tags": [
+        "animation",
+        "humanoid",
+        "retargeting"
+      ],
+      "author": "chomnr",
+      "url": "https://sbox.game/learn/notpointless/retarget-humanoid-animations"
     },
     {
       "path": "redkite/razor-basics-text-buttons-events",

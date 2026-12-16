@@ -7,15 +7,15 @@ author_slug: notpointless
 topic: Capable
 content_type: Video
 tags: [animations, character, easy, importing]
-rating: 3
-views: 692
+rating: 2
+views: 848
 upvotes: 3
-downvotes: 0
+downvotes: 1
 updated: 'Updated
 
   one month ago'
 summary: import and rig custom player models
-scraped_at: '2026-12-16T01:59:55Z'
+scraped_at: '2026-12-16T16:49:16Z'
 ---
 
 # Importing & Rigging Custom Player Models
