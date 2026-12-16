@@ -8,14 +8,14 @@ topic: Capable
 content_type: Text
 tags: [hammer, mapping, porting, source]
 rating: 3
-views: 6135
+views: 6226
 upvotes: 3
 downvotes: 0
 updated: 'Updated
 
   7 months ago'
 summary: Step-by-step guide on how to port maps from any Source engine game
-scraped_at: '2026-12-15T00:51:45Z'
+scraped_at: '2026-12-16T01:59:55Z'
 ---
 
 # Porting Source maps
