@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-16T16:49:16Z",
-  "count": 42,
+  "scraped_at": "2026-12-17T12:34:04Z",
+  "count": 43,
   "tutorials": [
     {
       "path": "facepunch/creating-a-door",
@@ -442,6 +442,20 @@
       "url": "https://sbox.game/learn/jogamedev/multiplayer-101"
     },
     {
+      "path": "notpointless/retarget-humanoid-animations",
+      "title": "Retargeting Humanoid Animations",
+      "difficulty": "Beginner",
+      "topic": "Animation",
+      "content_type": "Video",
+      "tags": [
+        "animation",
+        "humanoid",
+        "retargeting"
+      ],
+      "author": "chomnr",
+      "url": "https://sbox.game/learn/notpointless/retarget-humanoid-animations"
+    },
+    {
       "path": "titanovsky/sync_ava_cosm",
       "title": "👗 Sync avatar's cosmetics",
       "difficulty": "Beginner",
@@ -470,20 +484,6 @@
       ],
       "author": "Rabbi32",
       "url": "https://sbox.game/learn/rabbi32/shaders-for-noobs"
-    },
-    {
-      "path": "notpointless/retarget-humanoid-animations",
-      "title": "Retargeting Humanoid Animations",
-      "difficulty": "Beginner",
-      "topic": "Animation",
-      "content_type": "Video",
-      "tags": [
-        "animation",
-        "humanoid",
-        "retargeting"
-      ],
-      "author": "chomnr",
-      "url": "https://sbox.game/learn/notpointless/retarget-humanoid-animations"
     },
     {
       "path": "redkite/razor-basics-text-buttons-events",
@@ -573,6 +573,21 @@
       "url": "https://sbox.game/learn/titanovsky/useful_links_mapping"
     },
     {
+      "path": "cleverfox/toggle-explosive-flammable-prop",
+      "title": "How to make your prop Explosive/Flammable",
+      "difficulty": "Beginner",
+      "topic": "Editor",
+      "content_type": "Text",
+      "tags": [
+        "explosive",
+        "flammable",
+        "kv3",
+        "modelpropdata"
+      ],
+      "author": "Cleverfox",
+      "url": "https://sbox.game/learn/cleverfox/toggle-explosive-flammable-prop"
+    },
+    {
       "path": "redkite/basic-game-resources-tutorial",
       "title": "🧧 Basic resources tutorial",
       "difficulty": "Beginner",
@@ -602,8 +617,8 @@
   ],
   "defender": {
     "active": true,
-    "scanned": 44,
-    "passed": 42,
+    "scanned": 45,
+    "passed": 43,
     "blocked": [
       {
         "source": "nite/lowcfg",
