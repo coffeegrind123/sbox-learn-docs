@@ -9,15 +9,15 @@ topic: Editor
 content_type: Text
 tags: [explosive, flammable, kv3, modelpropdata]
 rating: 0
-views: 15
+views: 23
 upvotes: 0
 downvotes: 0
 updated: 'Updated
 
-  17 hours ago'
+  2 days ago'
 summary: Utilize S&box's built in explosive/flammable properties without C# components
   for your props. Works in Sandbox game mode!
-scraped_at: '2026-12-17T12:34:04Z'
+scraped_at: '2026-12-18T12:09:48Z'
 ---
 
 # How to make your prop Explosive/Flammable

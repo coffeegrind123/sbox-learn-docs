@@ -8,14 +8,14 @@ topic: Capable
 content_type: Text
 tags: [gameplay, service, streamer, streaming]
 rating: 4
-views: 3123
+views: 3129
 upvotes: 9
 downvotes: 0
 updated: 'Updated
 
   6 months ago'
 summary: How to make a game that Twitch viewers can interact with
-scraped_at: '2026-12-17T12:34:04Z'
+scraped_at: '2026-12-18T12:09:48Z'
 ---
 
 # Introduction to the Streamer Api
