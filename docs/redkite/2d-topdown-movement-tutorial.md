@@ -9,7 +9,7 @@ topic: Gameplay
 content_type: Text
 tags: [2d, animation, camera, gameplay]
 rating: 2
-views: 424
+views: 432
 upvotes: 2
 downvotes: 0
 updated: 'Updated
@@ -17,7 +17,7 @@ updated: 'Updated
   2 months ago'
 summary: A beginner friendly walk through for making simple 2D top down animated movement
   with camera following.
-scraped_at: '2026-12-18T12:09:48Z'
+scraped_at: '2026-12-19T11:37:57Z'
 ---
 
 # 🧧 Top down 2D Player movement and sprite animation tutorial

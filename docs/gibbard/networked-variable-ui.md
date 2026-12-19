@@ -9,14 +9,14 @@ topic: Networking
 content_type: Text
 tags: [beginner, networking, ui]
 rating: 4
-views: 3677
+views: 3682
 upvotes: 9
 downvotes: 0
 updated: 'Updated
 
   7 months ago'
 summary: How to show a networked variable in your UI, like a score or a timer.
-scraped_at: '2026-12-18T12:09:48Z'
+scraped_at: '2026-12-19T11:37:57Z'
 ---
 
 # Displaying networked variables in UI

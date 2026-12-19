@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-18T12:09:48Z",
-  "count": 44,
+  "scraped_at": "2026-12-19T11:37:57Z",
+  "count": 43,
   "tutorials": [
     {
       "path": "facepunch/creating-a-door",
@@ -54,21 +54,6 @@
       "tags": [],
       "author": "Braxnet",
       "url": "https://sbox.game/learn/brax/ide-setup"
-    },
-    {
-      "path": "bobmac/sboxcustompmguide",
-      "title": "Bob’s Guides : S&box Custom Playermodel Guide [For your games!]",
-      "difficulty": "Beginner",
-      "topic": "Modelling",
-      "content_type": "Text",
-      "tags": [
-        "beginnerfriendly",
-        "custompm",
-        "easy",
-        "sboxpm"
-      ],
-      "author": "Bobmac",
-      "url": "https://sbox.game/learn/bobmac/sboxcustompmguide"
     },
     {
       "path": "carsonk/shader_quality_settings",
@@ -183,6 +168,21 @@
       ],
       "author": "Facepunch",
       "url": "https://sbox.game/learn/facepunch/modeldoc-basics"
+    },
+    {
+      "path": "bobmac/sboxcustompmguide",
+      "title": "Bob’s Guides : S&box Custom Playermodel Guide [For your games!]",
+      "difficulty": "Beginner",
+      "topic": "Modelling",
+      "content_type": "Text",
+      "tags": [
+        "beginnerfriendly",
+        "custompm",
+        "easy",
+        "sboxpm"
+      ],
+      "author": "Bobmac",
+      "url": "https://sbox.game/learn/bobmac/sboxcustompmguide"
     },
     {
       "path": "facepunch/making-a-first-person-game",
@@ -413,21 +413,6 @@
       "url": "https://sbox.game/learn/facepunch/creating-a-room"
     },
     {
-      "path": "beswitched/git-lfs",
-      "title": "Git LFS & .gitattributes setup",
-      "difficulty": null,
-      "topic": "Capable",
-      "content_type": "Text",
-      "tags": [
-        "git",
-        "gitattributes",
-        "github",
-        "lfs"
-      ],
-      "author": "BESWITCHED",
-      "url": "https://sbox.game/learn/beswitched/git-lfs"
-    },
-    {
       "path": "jogamedev/multiplayer-101",
       "title": "Multiplayer 101 - Easy as pie!",
       "difficulty": null,
@@ -633,12 +618,19 @@
   "defender": {
     "active": true,
     "scanned": 45,
-    "passed": 44,
+    "passed": 43,
     "blocked": [
       {
         "source": "nite/lowcfg",
         "riskLevel": "high",
-        "tier2Score": 0.9561267568543602,
+        "tier2Score": 0.9641149675171444,
+        "detections": [],
+        "patternsByField": {}
+      },
+      {
+        "source": "beswitched/git-lfs",
+        "riskLevel": "high",
+        "tier2Score": 0.9545349591557527,
         "detections": [],
         "patternsByField": {}
       }

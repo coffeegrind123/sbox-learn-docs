@@ -9,14 +9,14 @@ topic: Coding
 content_type: Text
 tags: [beginner, hlsl, shaders, vfxwrapper]
 rating: 2
-views: 361
+views: 368
 upvotes: 1
 downvotes: 0
 updated: 'Updated
 
   one month ago'
 summary: Understand Shader code for S&box
-scraped_at: '2026-12-18T12:09:48Z'
+scraped_at: '2026-12-19T11:37:57Z'
 ---
 
 # 📜 Writing Shaders For Beginners
