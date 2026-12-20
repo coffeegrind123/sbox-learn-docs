@@ -1,12 +1,12 @@
 # The launcher, pinned to the SAME fork and commit the workflow downloads the
-# browser from (coffeegrind123/camoufox-free cg.22, the first under the
-# Camoucat name: camoucat-bin). An unpinned launcher pulled whatever PyPI had,
-# a launcher from a different project than the build. It is the fork's
-# `camoucat` wrapper at the repository root (no #subdirectory), which pins
-# coffeegrind123/camoucore by commit.
-camoucat[geoip] @ git+https://github.com/coffeegrind123/camoufox-free.git@d46822f5f233cd55f1e1c9535b6715664c7b1677
+# browser from (coffeegrind123/camoucat-pro-free cg.23: camoucat-bin). An
+# unpinned launcher pulled whatever PyPI had, a launcher from a different
+# project than the build. It is the fork's `camoucat` wrapper, in
+# packages/camoucat/pypi from cg.23 on, which pins coffeegrind123/camoucore
+# by commit.
+camoucat[geoip] @ git+https://github.com/coffeegrind123/camoucat-pro-free.git@f328269fc584c530b9197700af1bfca345fa1e46#subdirectory=packages/camoucat/pypi
 markdownify
 PyYAML
-# playwright: the launcher's own bound. cg.22's Juggler sends pageError's
+# playwright: the launcher's own bound. cg.23's Juggler sends pageError's
 # location.url (the reason for the old <1.60 pin), and its CI ran on 1.62.
 playwright<1.63

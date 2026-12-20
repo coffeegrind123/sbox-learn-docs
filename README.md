@@ -79,12 +79,12 @@ pip install -r requirements.txt
 npm install --omit=dev
 
 # Camoufox needs a prebuilt binary. CI uses the patched fork at
-# coffeegrind123/camoufox-free; locally you can either fetch the same
-# release or use a system-installed camoufox.
+# coffeegrind123/camoucat-pro-free; locally fetch the release
+# .github/workflows/scrape.yml pins.
 mkdir -p camoufox_build
-curl -L -o camoufox.zip "https://github.com/coffeegrind123/camoufox-free/releases/download/v159.0.1-beta.35-cg.15/camoufox-159.0.1-beta.35-lin.x86_64.zip"
+curl -L -o camoufox.zip "https://github.com/coffeegrind123/camoucat-pro-free/releases/download/v159.0.1-beta.35-cg.23/camoucat-159.0.1-beta.35-lin.x86_64.zip"
 unzip camoufox.zip -d camoufox_build && rm camoufox.zip
-chmod +x camoufox_build/camoufox-bin
+chmod +x camoufox_build/camoucat-bin
 
 python src/scrape.py --output ../docs
 # Or scrape a single tutorial:
