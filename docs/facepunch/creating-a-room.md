@@ -9,14 +9,14 @@ topic: Mapping
 content_type: Text
 tags: [map, mapping]
 rating: 3
-views: 3972
+views: 3988
 upvotes: 5
 downvotes: 1
 updated: 'Updated
 
   7 months ago'
 summary: Build your first playable room in s&box using the Mapping tools.
-scraped_at: '2026-12-19T11:37:57Z'
+scraped_at: '2026-12-20T11:45:56Z'
 ---
 
 # Creating Your First Room

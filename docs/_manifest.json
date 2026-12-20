@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-19T11:37:57Z",
-  "count": 43,
+  "scraped_at": "2026-12-20T11:45:56Z",
+  "count": 44,
   "tutorials": [
     {
       "path": "facepunch/creating-a-door",
@@ -330,6 +330,20 @@
       "url": "https://sbox.game/learn/facepunch/map-project"
     },
     {
+      "path": "notpointless/retarget-humanoid-animations",
+      "title": "Retargeting Humanoid Animations",
+      "difficulty": "Beginner",
+      "topic": "Animation",
+      "content_type": "Video",
+      "tags": [
+        "animation",
+        "humanoid",
+        "retargeting"
+      ],
+      "author": "chomnr",
+      "url": "https://sbox.game/learn/notpointless/retarget-humanoid-animations"
+    },
+    {
       "path": "brax/viewmodel-fov",
       "title": "Seperate viewmodel FOV rendering",
       "difficulty": null,
@@ -413,6 +427,21 @@
       "url": "https://sbox.game/learn/facepunch/creating-a-room"
     },
     {
+      "path": "beswitched/git-lfs",
+      "title": "Git LFS & .gitattributes setup",
+      "difficulty": null,
+      "topic": "Capable",
+      "content_type": "Text",
+      "tags": [
+        "git",
+        "gitattributes",
+        "github",
+        "lfs"
+      ],
+      "author": "BESWITCHED",
+      "url": "https://sbox.game/learn/beswitched/git-lfs"
+    },
+    {
       "path": "jogamedev/multiplayer-101",
       "title": "Multiplayer 101 - Easy as pie!",
       "difficulty": null,
@@ -425,20 +454,6 @@
       ],
       "author": "jogamedev",
       "url": "https://sbox.game/learn/jogamedev/multiplayer-101"
-    },
-    {
-      "path": "notpointless/retarget-humanoid-animations",
-      "title": "Retargeting Humanoid Animations",
-      "difficulty": "Beginner",
-      "topic": "Animation",
-      "content_type": "Video",
-      "tags": [
-        "animation",
-        "humanoid",
-        "retargeting"
-      ],
-      "author": "chomnr",
-      "url": "https://sbox.game/learn/notpointless/retarget-humanoid-animations"
     },
     {
       "path": "notpointless/creating-custom-player-models",
@@ -618,19 +633,12 @@
   "defender": {
     "active": true,
     "scanned": 45,
-    "passed": 43,
+    "passed": 44,
     "blocked": [
       {
         "source": "nite/lowcfg",
         "riskLevel": "high",
-        "tier2Score": 0.9641149675171444,
-        "detections": [],
-        "patternsByField": {}
-      },
-      {
-        "source": "beswitched/git-lfs",
-        "riskLevel": "high",
-        "tier2Score": 0.9545349591557527,
+        "tier2Score": 0.9561267568543602,
         "detections": [],
         "patternsByField": {}
       }
