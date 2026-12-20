@@ -8,14 +8,14 @@ difficulty: Beginner
 topic: UI
 tags: [hud, panel, razor, ui]
 rating: 4
-views: 5160
+views: 5167
 upvotes: 20
 downvotes: 1
 updated: 'Updated
 
   7 months ago'
 summary: A.K.A. "Why doesn't my panel update?"
-scraped_at: '2026-12-20T11:45:56Z'
+scraped_at: '2026-12-20T21:59:37Z'
 ---
 
 # Understanding the Razor's Reactivity

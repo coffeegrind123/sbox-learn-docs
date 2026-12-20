@@ -9,14 +9,14 @@ topic: Coding
 content_type: Text
 tags: [code, entity, game, sandbox]
 rating: 4
-views: 4023
+views: 4031
 upvotes: 8
 downvotes: 0
 updated: 'Updated
 
   7 months ago'
 summary: A quick-guide on creating your first entity for our Sandbox game.
-scraped_at: '2026-12-20T11:45:56Z'
+scraped_at: '2026-12-20T21:59:37Z'
 ---
 
 # Creating an Entity for Sandbox
