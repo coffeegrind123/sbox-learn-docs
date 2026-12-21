@@ -9,7 +9,7 @@ topic: Animation
 content_type: Video
 tags: [animation, humanoid, retargeting]
 rating: 2
-views: 841
+views: 851
 upvotes: 2
 downvotes: 1
 updated: 'Updated
@@ -17,7 +17,7 @@ updated: 'Updated
   3 months ago'
 summary: Retarget humanoid animations between different rigs in s&box with automatic
   bone mapping, root motion, and optional animation variants.
-scraped_at: '2026-12-20T21:59:37Z'
+scraped_at: '2026-12-21T14:30:50Z'
 ---
 
 # Retargeting Humanoid Animations

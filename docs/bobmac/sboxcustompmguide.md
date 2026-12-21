@@ -9,7 +9,7 @@ topic: Modelling
 content_type: Text
 tags: [beginnerfriendly, custompm, easy, sboxpm]
 rating: 4
-views: 8408
+views: 8474
 upvotes: 14
 downvotes: 1
 updated: 'Updated
@@ -17,7 +17,7 @@ updated: 'Updated
   7 months ago'
 summary: A guide for porting Custom models & S1 models into S&box as custom player
   models!
-scraped_at: '2026-12-20T21:59:37Z'
+scraped_at: '2026-12-21T14:30:50Z'
 ---
 
 # Bob’s Guides : S&box Custom Playermodel Guide [For your games!]
