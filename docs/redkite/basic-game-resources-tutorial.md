@@ -9,15 +9,15 @@ topic: Editor
 content_type: Text
 tags: [editor, resources, ui]
 rating: 0
-views: 230
+views: 233
 upvotes: 0
 downvotes: 0
 updated: 'Updated
 
-  one month ago'
+  2 months ago'
 summary: A beginner friendly walk through to defining and creating your own assets
   using resources.
-scraped_at: '2026-12-21T14:30:50Z'
+scraped_at: '2026-12-22T12:51:35Z'
 ---
 
 # 🧧 Basic resources tutorial

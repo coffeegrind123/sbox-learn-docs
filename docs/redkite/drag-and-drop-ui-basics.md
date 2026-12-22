@@ -9,14 +9,14 @@ topic: UI
 content_type: Text
 tags: [razor, ui]
 rating: 0
-views: 242
+views: 245
 upvotes: 0
 downvotes: 0
 updated: 'Updated
 
   2 months ago'
 summary: A beginner friendly walk through for making drag and drop-able cards.
-scraped_at: '2026-12-21T14:30:50Z'
+scraped_at: '2026-12-22T12:51:35Z'
 ---
 
 # 🧧 Drag and drop cards UI

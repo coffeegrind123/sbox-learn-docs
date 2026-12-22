@@ -8,19 +8,21 @@ topic: Capable
 content_type: Video
 tags: [animations, character, easy, importing]
 rating: 2
-views: 1530
+views: 1605
 upvotes: 3
 downvotes: 2
 updated: 'Updated
 
   one month ago'
 summary: import and rig custom player models
-scraped_at: '2026-12-21T14:30:50Z'
+scraped_at: '2026-12-22T12:51:35Z'
 ---
 
 # Importing & Rigging Custom Player Models
 
 > import and rig custom player models
+
+# THIS GUIDE IS OUTDATED, PLEASE USE [**TOOLGUN**](https://github.com/zeljkovranjes/toolgun)
 
 # **Importing Custom Player Models**
 
