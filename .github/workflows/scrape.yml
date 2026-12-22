@@ -25,18 +25,18 @@ jobs:
         uses: actions/cache@v4
         with:
           path: backend/camoufox_build
-          key: camoufox-cg-v159.0.1-beta.35-cg.23-v1
+          key: camoufox-cg-v159.0.1-beta.35-cg.24-v1
 
       - name: Download camoufox browser
         if: steps.cache-camoufox.outputs.cache-hit != 'true'
         run: |
           cd backend
-          curl -fL -o camoufox.zip "https://github.com/coffeegrind123/camoucat-pro-free/releases/download/v159.0.1-beta.35-cg.23/camoucat-159.0.1-beta.35-lin.x86_64.zip"
-          echo "edab54c54b031057b6d323d73ef7bd9d3aec77bd253a43967f6e7824311995fb  camoufox.zip" | sha256sum -c -
+          curl -fL -o camoufox.zip "https://github.com/coffeegrind123/camoucat-pro-free/releases/download/v159.0.1-beta.35-cg.24/camoucat-159.0.1-beta.35-lin.x86_64.zip"
+          echo "5ef085b03620679c524c970ecd12f3a743bc6bad28e8478276beef9e12828fa4  camoufox.zip" | sha256sum -c -
           unzip -q camoufox.zip -d camoufox_build
           rm camoufox.zip
           chmod +x camoufox_build/camoucat-bin
-          # cg.23 ships no version.json; setup_camoufox.py synthesises it from
+          # cg.24 ships no version.json; setup_camoufox.py synthesises it from
           # application.ini for builds that do not. Assert on what the archive contains.
           test -f camoufox_build/version.json || echo "no version.json in archive (setup_camoufox.py will synthesise it)"
           test -x camoufox_build/camoucat-bin || { echo "no camoucat-bin in archive"; exit 1; }
