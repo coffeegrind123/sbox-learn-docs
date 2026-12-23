@@ -9,14 +9,14 @@ topic: UI
 content_type: Text
 tags: [css, image, images, panel]
 rating: 3
-views: 2078
+views: 2083
 upvotes: 5
 downvotes: 0
 updated: 'Updated
 
   5 months ago'
 summary: How to add images to your razor ui
-scraped_at: '2026-12-22T13:39:30Z'
+scraped_at: '2026-12-23T13:16:35Z'
 ---
 
 # Adding images to UI

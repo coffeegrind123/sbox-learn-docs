@@ -17,7 +17,7 @@ updated: 'Updated
   7 months ago'
 summary: A comprehensive beginners resource collection helping you getting started
   with game development in s&box.
-scraped_at: '2026-12-22T13:39:30Z'
+scraped_at: '2026-12-23T13:16:35Z'
 ---
 
 # 🎓 Freaks Beginner Resources

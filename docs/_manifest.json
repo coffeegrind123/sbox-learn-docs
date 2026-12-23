@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-22T13:39:30Z",
-  "count": 44,
+  "scraped_at": "2026-12-23T13:16:35Z",
+  "count": 43,
   "tutorials": [
     {
       "path": "facepunch/creating-a-door",
@@ -427,19 +427,19 @@
       "url": "https://sbox.game/learn/facepunch/creating-a-room"
     },
     {
-      "path": "beswitched/git-lfs",
-      "title": "Git LFS & .gitattributes setup",
-      "difficulty": null,
-      "topic": "Capable",
+      "path": "aloshi/setting-up-a-weapon",
+      "title": "Setting Up a Basic Weapon",
+      "difficulty": "Beginner",
+      "topic": "Gameplay",
       "content_type": "Text",
       "tags": [
-        "git",
-        "gitattributes",
-        "github",
-        "lfs"
+        "basecombatweapon",
+        "viewmodel",
+        "weapon",
+        "worldmodel"
       ],
-      "author": "BESWITCHED",
-      "url": "https://sbox.game/learn/beswitched/git-lfs"
+      "author": "aloshi",
+      "url": "https://sbox.game/learn/aloshi/setting-up-a-weapon"
     },
     {
       "path": "jogamedev/multiplayer-101",
@@ -511,21 +511,6 @@
       ],
       "author": "redkite",
       "url": "https://sbox.game/learn/redkite/razor-basics-text-buttons-events"
-    },
-    {
-      "path": "aloshi/setting-up-a-weapon",
-      "title": "Setting Up a Basic Weapon",
-      "difficulty": "Beginner",
-      "topic": "Gameplay",
-      "content_type": "Text",
-      "tags": [
-        "basecombatweapon",
-        "viewmodel",
-        "weapon",
-        "worldmodel"
-      ],
-      "author": "aloshi",
-      "url": "https://sbox.game/learn/aloshi/setting-up-a-weapon"
     },
     {
       "path": "facepunch/citizen-look-at-targeting",
@@ -633,12 +618,19 @@
   "defender": {
     "active": true,
     "scanned": 45,
-    "passed": 44,
+    "passed": 43,
     "blocked": [
       {
         "source": "nite/lowcfg",
         "riskLevel": "high",
-        "tier2Score": 0.9561267568543602,
+        "tier2Score": 0.9641149675171444,
+        "detections": [],
+        "patternsByField": {}
+      },
+      {
+        "source": "beswitched/git-lfs",
+        "riskLevel": "high",
+        "tier2Score": 0.9545349591557527,
         "detections": [],
         "patternsByField": {}
       }
