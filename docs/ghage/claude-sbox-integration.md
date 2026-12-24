@@ -8,7 +8,7 @@ topic: Expert
 content_type: Text
 tags: [agent, ai, automation, claude]
 rating: 1
-views: 6157
+views: 6170
 upvotes: 3
 downvotes: 7
 updated: 'Updated
@@ -16,7 +16,7 @@ updated: 'Updated
   7 months ago'
 summary: Wire a coding agent into the live editor — drive the scene, query the API,
   write C#, all over a localhost MCP server.
-scraped_at: '2026-12-23T13:16:35Z'
+scraped_at: '2026-12-24T13:26:50Z'
 ---
 
 # Claude Code (and any MCP client) inside sbox-dev

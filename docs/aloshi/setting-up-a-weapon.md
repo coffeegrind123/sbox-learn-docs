@@ -8,16 +8,16 @@ difficulty: Beginner
 topic: Gameplay
 content_type: Text
 tags: [basecombatweapon, viewmodel, weapon, worldmodel]
-rating: 2
-views: 782
-upvotes: 2
+rating: 3
+views: 805
+upvotes: 3
 downvotes: 0
 updated: 'Updated
 
   2 months ago'
 summary: Set up a pistol that can be added to the Inventory component's Loadout as
   a starting weapon. Works in first and third person.
-scraped_at: '2026-12-23T13:16:35Z'
+scraped_at: '2026-12-24T13:26:50Z'
 ---
 
 # Setting Up a Basic Weapon

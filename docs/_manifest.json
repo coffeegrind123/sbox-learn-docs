@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-23T13:16:35Z",
+  "scraped_at": "2026-12-24T13:26:50Z",
   "count": 43,
   "tutorials": [
     {
@@ -275,6 +275,21 @@
       "url": "https://sbox.game/learn/cseliot/sbox-resources"
     },
     {
+      "path": "aloshi/setting-up-a-weapon",
+      "title": "Setting Up a Basic Weapon",
+      "difficulty": "Beginner",
+      "topic": "Gameplay",
+      "content_type": "Text",
+      "tags": [
+        "basecombatweapon",
+        "viewmodel",
+        "weapon",
+        "worldmodel"
+      ],
+      "author": "aloshi",
+      "url": "https://sbox.game/learn/aloshi/setting-up-a-weapon"
+    },
+    {
       "path": "facepunch/stats-and-leaderboards",
       "title": "How do I use the Stats System?",
       "difficulty": "Beginner",
@@ -425,21 +440,6 @@
       ],
       "author": "Facepunch",
       "url": "https://sbox.game/learn/facepunch/creating-a-room"
-    },
-    {
-      "path": "aloshi/setting-up-a-weapon",
-      "title": "Setting Up a Basic Weapon",
-      "difficulty": "Beginner",
-      "topic": "Gameplay",
-      "content_type": "Text",
-      "tags": [
-        "basecombatweapon",
-        "viewmodel",
-        "weapon",
-        "worldmodel"
-      ],
-      "author": "aloshi",
-      "url": "https://sbox.game/learn/aloshi/setting-up-a-weapon"
     },
     {
       "path": "jogamedev/multiplayer-101",
