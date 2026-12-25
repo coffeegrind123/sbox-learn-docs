@@ -8,14 +8,14 @@ topic: Capable
 content_type: Text
 tags: [git, gitattributes, github, lfs]
 rating: 2
-views: 810
+views: 816
 upvotes: 2
 downvotes: 0
 updated: 'Updated
 
   4 months ago'
 summary: A guide on how to setup Git Large File Storage (LFS) for S&box
-scraped_at: '2026-12-22T13:39:30Z'
+scraped_at: '2026-12-25T13:15:08Z'
 ---
 
 # Git LFS & .gitattributes setup
