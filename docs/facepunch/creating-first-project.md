@@ -9,14 +9,14 @@ topic: Editor
 content_type: Text
 tags: [beginner, editor, game, guide]
 rating: 3
-views: 3667
+views: 3685
 upvotes: 3
 downvotes: 0
 updated: 'Updated
 
   7 months ago'
 summary: A beginners guide to creating your first project in the s&box editor
-scraped_at: '2026-12-25T13:15:08Z'
+scraped_at: '2026-12-26T12:36:18Z'
 ---
 
 # Creating your First Project
