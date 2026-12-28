@@ -9,14 +9,14 @@ topic: Mapping
 content_type: Text
 tags: [face, hammer, links, map]
 rating: 1
-views: 3563
+views: 3566
 upvotes: 3
 downvotes: 5
 updated: 'Updated
 
   7 months ago'
 summary: just some useful links and guides
-scraped_at: '2026-12-27T12:49:01Z'
+scraped_at: '2026-12-28T15:48:59Z'
 ---
 
 # 🏛️ Useful links / Полезные ссылки (Mapping)

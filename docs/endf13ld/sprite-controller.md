@@ -7,7 +7,7 @@ author_slug: endf13ld
 topic: Capable
 content_type: Text
 rating: 3
-views: 427
+views: 432
 upvotes: 3
 downvotes: 0
 updated: 'Updated
@@ -16,7 +16,7 @@ updated: 'Updated
 summary: The SpriteController in s&box uses C# to convert player input relative to
   the camera's perspective, drive horizontal and vertical movement via CharacterController,
   and trigger 4-way sprite animations.
-scraped_at: '2026-12-27T12:49:01Z'
+scraped_at: '2026-12-28T15:48:59Z'
 ---
 
 # Creating a Sprite Controller in s&box
