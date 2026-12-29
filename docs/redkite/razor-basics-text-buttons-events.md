@@ -9,14 +9,14 @@ topic: UI
 content_type: Text
 tags: [ui]
 rating: 2
-views: 305
+views: 308
 upvotes: 1
 downvotes: 0
 updated: 'Updated
 
   2 months ago'
 summary: A beginner friendly walk through for making simple interactive game UI.
-scraped_at: '2026-12-28T15:48:59Z'
+scraped_at: '2026-12-29T14:41:32Z'
 ---
 
 # 🧧 Razor basics: text, buttons and events

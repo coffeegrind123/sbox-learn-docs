@@ -1,21 +1,7 @@
 {
-  "scraped_at": "2026-12-28T15:48:59Z",
+  "scraped_at": "2026-12-29T14:41:32Z",
   "count": 43,
   "tutorials": [
-    {
-      "path": "facepunch/creating-a-door",
-      "title": "Creating a Door",
-      "difficulty": "Beginner",
-      "topic": "Mapping",
-      "content_type": "Text",
-      "tags": [
-        "door",
-        "map",
-        "mapping"
-      ],
-      "author": "Facepunch",
-      "url": "https://sbox.game/learn/facepunch/creating-a-door"
-    },
     {
       "path": "shadb/jiggle-101",
       "title": "Setting up jigglebones for cosmetics",
@@ -44,6 +30,20 @@
       ],
       "author": "Frxxks",
       "url": "https://sbox.game/learn/frxxks/beginner-resources"
+    },
+    {
+      "path": "facepunch/creating-a-door",
+      "title": "Creating a Door",
+      "difficulty": "Beginner",
+      "topic": "Mapping",
+      "content_type": "Text",
+      "tags": [
+        "door",
+        "map",
+        "mapping"
+      ],
+      "author": "Facepunch",
+      "url": "https://sbox.game/learn/facepunch/creating-a-door"
     },
     {
       "path": "brax/ide-setup",
@@ -369,6 +369,21 @@
       "url": "https://sbox.game/learn/redkite/2d-topdown-movement-tutorial"
     },
     {
+      "path": "aloshi/setting-up-a-weapon",
+      "title": "Setting Up a Basic Weapon",
+      "difficulty": "Beginner",
+      "topic": "Gameplay",
+      "content_type": "Text",
+      "tags": [
+        "basecombatweapon",
+        "viewmodel",
+        "weapon",
+        "worldmodel"
+      ],
+      "author": "aloshi",
+      "url": "https://sbox.game/learn/aloshi/setting-up-a-weapon"
+    },
+    {
       "path": "carsonk/how-to-make-ui",
       "title": "How to make UI in S&box",
       "difficulty": "Beginner",
@@ -425,21 +440,6 @@
       ],
       "author": "Facepunch",
       "url": "https://sbox.game/learn/facepunch/creating-a-room"
-    },
-    {
-      "path": "aloshi/setting-up-a-weapon",
-      "title": "Setting Up a Basic Weapon",
-      "difficulty": "Beginner",
-      "topic": "Gameplay",
-      "content_type": "Text",
-      "tags": [
-        "basecombatweapon",
-        "viewmodel",
-        "weapon",
-        "worldmodel"
-      ],
-      "author": "aloshi",
-      "url": "https://sbox.game/learn/aloshi/setting-up-a-weapon"
     },
     {
       "path": "jogamedev/multiplayer-101",
