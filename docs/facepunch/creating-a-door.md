@@ -9,14 +9,14 @@ topic: Mapping
 content_type: Text
 tags: [door, map, mapping]
 rating: 5
-views: 5581
+views: 5600
 upvotes: 27
 downvotes: 1
 updated: 'Updated
 
   7 months ago'
 summary: How to make a basic door.
-scraped_at: '2026-12-29T14:41:32Z'
+scraped_at: '2026-12-30T13:49:21Z'
 ---
 
 # Creating a Door

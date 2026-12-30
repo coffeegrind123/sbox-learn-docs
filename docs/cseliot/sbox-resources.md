@@ -9,14 +9,14 @@ topic: Platform
 content_type: Text
 tags: [guides, links, maps, tutorial]
 rating: 3
-views: 3487
+views: 3488
 upvotes: 5
 downvotes: 0
 updated: 'Updated
 
   7 months ago'
 summary: An Open-Source "Subway Map" for all things S&Box
-scraped_at: '2026-12-29T14:41:32Z'
+scraped_at: '2026-12-30T13:49:21Z'
 ---
 
 # SBox Resources, An Open-Source "Subway Map" for all things S&Box
@@ -29,7 +29,7 @@ Hence [SBOX-RESOURCES](https://github.com/CSEliot/sbox-resources) (https://githu
   
 Updates posted here: <https://sbox.game/f/resources/2447/1/#post5>  
   
-[![](https://opengraph.githubassets.com/073884e9b842574ece6cf93f10ea080b12276ba7f940ed6b3f5088ec4ac065b1/CSEliot/sbox-resources)
+[![](https://opengraph.githubassets.com/10340caac94246f066b474aff27f99a751638d1faaf4f776a0485f103aa7ce8e/CSEliot/sbox-resources)
 
 GitHub
 
