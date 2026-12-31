@@ -9,14 +9,14 @@ topic: Gameplay
 content_type: Text
 tags: [at, citizen, eyes, look]
 rating: 2
-views: 426
+views: 432
 upvotes: 1
 downvotes: 0
 updated: 'Updated
 
   3 months ago'
 summary: get your player eyes and/or head to look at anything
-scraped_at: '2026-12-30T14:05:45Z'
+scraped_at: '2026-12-31T14:00:25Z'
 ---
 
 # Making eyes look-at a target (Citizens)
