@@ -9,14 +9,14 @@ topic: Editor
 content_type: Text
 tags: [beginner, editor, game, guide]
 rating: 4
-views: 7813
+views: 7829
 upvotes: 7
 downvotes: 0
 updated: 'Updated
 
   7 months ago'
 summary: How to create a First Person game
-scraped_at: '2026-12-31T14:00:25Z'
+scraped_at: '2027-01-01T14:40:06Z'
 ---
 
 # Making a First Person Game
