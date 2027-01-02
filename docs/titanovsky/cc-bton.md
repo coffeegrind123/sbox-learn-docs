@@ -8,14 +8,14 @@ difficulty: Beginner
 topic: UI
 tags: [button, razor, scss, ui]
 rating: 3
-views: 4349
+views: 4357
 upvotes: 11
 downvotes: 2
 updated: 'Updated
 
   7 months ago'
 summary: ok, let's go make
-scraped_at: '2027-01-01T14:40:06Z'
+scraped_at: '2027-01-02T13:13:18Z'
 ---
 
 # 👽 How to make button

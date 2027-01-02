@@ -8,14 +8,14 @@ difficulty: Beginner
 topic: Coding
 content_type: Text
 rating: 5
-views: 6595
+views: 6609
 upvotes: 23
 downvotes: 0
 updated: 'Updated
 
   7 months ago'
 summary: How to set up your IDE so Intellisense/lookups work
-scraped_at: '2027-01-01T14:40:06Z'
+scraped_at: '2027-01-02T13:13:18Z'
 ---
 
 # IDE Setup

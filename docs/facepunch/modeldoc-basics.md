@@ -9,14 +9,14 @@ topic: Editor
 content_type: Text
 tags: [3d, editor, intro, introduction]
 rating: 4
-views: 5713
+views: 5772
 upvotes: 7
 downvotes: 0
 updated: 'Updated
 
-  6 months ago'
+  7 months ago'
 summary: Import a 3D model and make your first .vmdl using ModelDoc
-scraped_at: '2027-01-01T14:40:06Z'
+scraped_at: '2027-01-02T13:13:18Z'
 ---
 
 # Intro to ModelDoc
